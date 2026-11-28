@@ -6,7 +6,7 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 
 ## 下载
 
-- [下载 v0.5.0-alpha.21 APK](https://github.com/shuimowang/QuickerLink/releases/tag/v0.5.0-alpha.21)
+- [下载 v0.5.0-alpha.22 APK](https://github.com/shuimowang/QuickerLink/releases/tag/v0.5.0-alpha.22)
 - [国内备用下载](https://111.229.149.25/public/share/kFe8Tmtj1Xou3V4tLirasg)
 - [查看全部版本](https://github.com/shuimowang/QuickerLink/releases)
 - [安装配套 Quicker Link 动作](https://getquicker.net/Sharedaction?code=b02b2732-f087-4e45-416d-08deee3e76ba)
@@ -22,7 +22,7 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 3. 在手机上扫描动作窗口生成的配对二维码。
 4. 首次连接后，应用会同步 Quicker 新面板中的 `_global` 与 `common` 动作；之后也可以手动刷新。
 
-配套动作以 Quicker `2.3.40.0` 为目标。Android `alpha.21` 配合 Quicker Link 动作修订版 42 使用。
+配套动作以 Quicker `2.3.50.0` 为验证目标。Android `alpha.22` 配合 Quicker Link 动作修订版 43 使用；请同步更新两端以使用 256 MiB 文件上限。
 
 已安装的用户可以从国内备用下载入口覆盖安装，或在 App 的“关于”页手动检查更新。
 
@@ -49,7 +49,7 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 - 高密度动作面板，同步动作图标、分组和快捷参数，支持新版 Quicker 文字图标
 - 执行动作、传递参数，以及终止持续运行的动作
 - 实时查看并点击电脑屏幕，查看和切换桌面窗口
-- 手机与电脑互传文本、通知和不超过 64 MiB 的小文件
+- 手机与电脑互传文本、通知和不超过 256 MiB 的文件
 - 文件使用独立的加密传输连接，显示进度、校验完整内容，并支持取消当前传输
 - 可从 Android 系统分享面板直接发送文本、图片和文件到电脑，支持多选文件顺序传输
 - Android 后台连接，自动接收电脑主动发来的文本、通知和文件
@@ -57,6 +57,8 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 - 睡眠、关机和重启 Quicker 等带二次确认的固定电脑控制
 - 可选 Quicker 官方远程推送模式；指定电脑离线时保留目标，不自动改发其他电脑
 - 应用内手动检查、校验和安装新版本
+
+电脑端传输暂存总预算为 1 GiB，屏幕快照数据上限保持 64 MiB。文件仍仅在局域网传输，云推送不传输文件本体。
 
 电脑主动发来的文件默认自动保存到手机“下载 / Quicker Link”，保持局域网后台连接时，切换应用或锁屏也能接收。多个文件按顺序处理，传输页和后台连接通知会显示进度，并支持取消当前接收。需要逐个确认时，可在“连接 → 增强功能”关闭“自动接收电脑文件”。多台手机接收同一文件时，完成或取消各自独立；长时间未完成的接收会明确提示重新发送。
 
