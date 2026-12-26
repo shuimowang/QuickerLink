@@ -6,7 +6,7 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 
 ## 下载
 
-- [下载 v0.5.0-alpha.24 APK](https://github.com/shuimowang/QuickerLink/releases/tag/v0.5.0-alpha.24)
+- [下载 v0.5.0-alpha.25 APK](https://github.com/shuimowang/QuickerLink/releases/tag/v0.5.0-alpha.25)
 - [国内备用下载](https://111.229.149.25/public/share/kFe8Tmtj1Xou3V4tLirasg)
 - [查看全部版本](https://github.com/shuimowang/QuickerLink/releases)
 - [安装配套 Quicker Link 动作](https://getquicker.net/Sharedaction?code=b02b2732-f087-4e45-416d-08deee3e76ba)
@@ -15,7 +15,13 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 
 首次安装时，Android 可能要求允许浏览器或文件管理器“安装未知应用”。应用不会自动更新；请在“关于”页面手动检查、下载，并在 Android 系统安装确认后完成升级。
 
-## 这版可以做什么
+## alpha.25 更新
+
+「电脑屏幕」已移到「传输」页顶部。连接后，点预览就能进入实时控制，旁边可以刷新和保存快照。文件、手机相册和剪贴板依次排列在下方。正在传输时，进度和取消按钮仍在上方。
+
+本次只更新安卓端，已使用 Quicker Link 动作修订版 48 的用户无需更新电脑端。
+
+## 常用功能
 
 - **等手机上线再发送。** 更新后先让手机连接一次。在电脑的「发送文件 → 待补送 / 分享动作」确认补送手机。文件发出后如果没有手机登记接收，电脑可以保留任务 24 小时，最多 32 项。指定手机重新上线后，电脑会检查原文件是否改变，再向这台手机补送。期间请保留原文件和路径。
 - **短时断线后继续传。** 局域网双向传输会从双方确认的位置继续。主动断开、切换电脑或结束进程后，请检查接收结果，必要时重新发送。
@@ -32,7 +38,7 @@ Quicker Link 是由困困君发布的非官方 Android 客户端，用手机连�
 3. 在手机上扫描动作窗口生成的配对二维码。
 4. 首次连接后，应用会同步 Quicker 新面板中的 `_global` 与 `common` 动作；之后也可以手动刷新。
 
-配套动作以 Quicker `2.3.71.0` 为验证目标。Android `alpha.24` 建议配合本页链接的最新 Quicker Link 动作使用。
+配套动作以 Quicker `2.3.71.0` 为验证目标。Android `alpha.25` 建议配合本页链接的最新 Quicker Link 动作使用。
 
 已安装的用户可以从国内备用下载入口覆盖安装，或在 App 的“关于”页手动检查更新。
 
